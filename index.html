@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portafolio Futurista — Aldo</title>
+
+    <!-- Tipografía moderna -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Estilos externos -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Metadatos para redes -->
+    <meta
+      name="description"
+      content="Portafolio futurista con animaciones, cards y estilo neon."
+    />
+  </head>
+  <body>
+    <div id="bg-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home">
+          <svg viewBox="0 0 24 24" class="logo" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+          </svg>
+          <span class="brand-text">Aldo<span class="dot">.</span></span>
+        </a>
+
+        <nav class="nav" aria-label="Navegación principal">
+          <a href="#projects">Proyectos</a>
+          <a href="#about">Sobre mí</a>
+          <a href="#contact">Contacto</a>
+          <button
+            id="themeToggle"
+            class="btn-ghost"
+            aria-pressed="false"
+            title="Alternar tema"
+          >
+            🌗
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="home" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <h1 class="title">
+              Diseño y código con estética <span class="neon">futurista</span>.
+            </h1>
+            <p class="lead">
+              Creo interfaces limpias, interacciones fluidas y experiencias con
+              estilo neon. Especializado en Frontend y UI/UX.
+            </p>
+            <div class="cta-row">
+              <a class="btn primary" href="#projects">Ver Proyectos</a>
+              <a class="btn outline" href="#contact">Contáctame</a>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-hidden="false">
+            <div class="card-inner">
+              <div class="stat">
+                <span class="stat-value">12+</span>
+                <span class="stat-label">Proyectos</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">4</span>
+                <span class="stat-label">Tecnologías</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">1</span>
+                <span class="stat-label">Meta</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 class="section-title">Proyectos destacados</h2>
+          <p class="section-sub">
+            Seleccioné algunos trabajos con detalles y demos.
+          </p>
+
+          <div class="projects-grid" id="projectsGrid">
+            <!-- Proyecto 1 -->
+            <article
+              class="project-card"
+              tabindex="0"
+              data-title="Nebula UI"
+              data-desc="UI kit futurista con componentes animados."
+              data-tech="HTML, CSS, JS"
+            >
+              <div class="project-media">
+                <div class="thumb shimmer"></div>
+              </div>
+              <div class="project-body">
+                <h3>Nebula UI</h3>
+                <p class="muted">UI kit — componentes reutilizables</p>
+                <div class="tags">
+                  <span>UI</span><span>Design System</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Proyecto 2 -->
+            <article
+              class="project-card"
+              tabindex="0"
+              data-title="Orbit Store"
+              data-desc="Tienda con microinteracciones y  animations."
+              data-tech="React, Tailwind"
+            >
+              <div class="project-media"><div class="thumb shimmer"></div></div>
+              <div class="project-body">
+                <h3>Orbit Store</h3>
+                <p class="muted">E-commerce demo animado</p>
+                <div class="tags"><span>React</span><span>UX</span></div>
+              </div>
+            </article>
+
+            <!-- Proyecto 3 -->
+            <article
+              class="project-card"
+              tabindex="0"
+              data-title="Synth Dashboard"
+              data-desc="Dashboard analítico con gráficas y estados en tiempo real."
+              data-tech="Vue, D3"
+            >
+              <div class="project-media"><div class="thumb shimmer"></div></div>
+              <div class="project-body">
+                <h3>Synth Dashboard</h3>
+                <p class="muted">Visualización de datos</p>
+                <div class="tags"><span>Data</span><span>Dashboard</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section alt">
+        <div class="container about-grid">
+          <div class="about-me">
+            <h2>Sobre mí</h2>
+            <p>
+              Soy diseñador-desarrollador, me encanta mezclar estética
+              retrofuturista con interfaces modernas. Busco claridad,
+              rendimiento y micro-interacciones memorables.
+            </p>
+
+            <ul class="skill-list" aria-label="Habilidades">
+              <li>HTML / CSS avanzado</li>
+              <li>JavaScript / Frameworks</li>
+              <li>UI/UX & prototipado</li>
+              <li>Accesibilidad & rendimiento</li>
+            </ul>
+          </div>
+
+          <div class="contact-card" id="contact">
+            <h3>¿Hablamos?</h3>
+            <p class="muted">Envíame un mensaje y armamos algo genial.</p>
+
+            <form id="contactForm" class="form">
+              <label for="name">Nombre</label>
+              <input id="name" name="name" required />
+
+              <label for="email">Correo</label>
+              <input id="email" type="email" name="email" required />
+
+              <label for="message">Mensaje</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+              ></textarea>
+
+              <div class="form-actions">
+                <button type="submit" class="btn primary">Enviar</button>
+                <button type="reset" class="btn outline">Limpiar</button>
+              </div>
+              <p id="formStatus" class="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© <span id="year"></span> Aldo. Diseño futurista.</small>
+        <div class="social">
+          <a href="#" aria-label="GitHub">GH</a>
+          <a href="#" aria-label="Twitter">TW</a>
+          <a href="#" aria-label="LinkedIn">LI</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal ligero para proyecto -->
+    <div
+      id="modal"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+    >
+      <div class="modal-panel" role="document">
+        <button id="modalClose" class="modal-close" aria-label="Cerrar">
+          ✕
+        </button>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <p class="muted" id="modalTech"></p>
+        <div class="modal-actions">
+          <a
+            id="modalDemo"
+            class="btn outline"
+            href="#"
+            target="_blank"
+            rel="noopener"
+            >Ver demo</a
+          >
+          <a
+            id="modalRepo"
+            class="btn primary"
+            href="#"
+            target="_blank"
+            rel="noopener"
+            >Repositorio</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js" defer></script>
+  </body>
+</html>
